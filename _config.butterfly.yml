@@ -1,0 +1,58 @@
+# Butterfly 主题配置（覆盖主题默认值，只写需要改的部分）
+# 完整可选项见 node_modules/hexo-theme-butterfly/_config.yml
+
+nav:
+  display_title: true
+  fixed: false
+
+# 顶部导航，格式：显示名: 路径 || 图标
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-user
+
+# 社交图标，格式：图标: 链接 || 名称 || 颜色
+social:
+  fab fa-github: https://github.com/guye-me || Github || '#24292e'
+  fas fa-envelope: mailto:you@example.com || Email || '#4a7dbe'
+
+# 首页副标题打字机效果
+subtitle:
+  enable: true
+  effect: true
+  sub:
+    - 记录与折腾
+    - 慢慢写，慢慢长
+  typed_option:
+
+# 首页文章摘要：1 全部显示 2 截断 3 自动识别 <!-- more -->
+index_post_content:
+  method: 3
+  length: 500
+
+# 目录
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+
+# 代码块
+code_blocks:
+  theme: light
+  macStyle: true
+  word_wrap: false
+
+# 页脚
+footer:
+  owner:
+    enable: true
+    since: 2026
+
+# 深色模式
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: 1
